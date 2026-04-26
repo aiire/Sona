@@ -1,0 +1,11 @@
+librosa
+dotenv
+elevenlabs
+pyaudio
+websockets
+numpy
+scipy
+resemblyzer
+sounddevice
+webrtcvad
+rnnoise-wrapper
